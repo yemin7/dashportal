@@ -1,0 +1,18 @@
+name: Project-1
+environments:
+
+  non-prod:
+    name: Non-Prod
+    resources:
+      - name: Domain 1
+        url: https://example.org
+      - name: App Domain
+        url: https://app.example.com
+
+  prod:
+    name: Production
+    resources:
+      - name: Domain 1
+        url: https://example.org
+      - name: App Domain
+        url: https://app.example.com
